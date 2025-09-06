@@ -1,0 +1,2110 @@
+ body {
+   font-family: Arial, sans-serif;
+   scroll-behavior: smooth;
+ }
+
+ * {
+   color: #000000;
+ }
+
+.hero {
+  background: linear-gradient(to right, #eef2f3, #2c3385);
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.custom-shape-divider-bottom-1752579395 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1752579395 svg {
+    position: relative;
+    display: block;
+    width: calc(134% + 1.3px);
+    height: 143px;
+}
+
+.custom-shape-divider-bottom-1752579395 .shape-fill {
+    fill: #FFFFFF;
+}
+
+
+@media (max-width: 991.98px) {
+  .custom-shape-divider-bottom-1752579395 {
+    display: none;
+  }
+}
+
+.p-custom{
+  padding-bottom: 8rem;
+  padding-top: 4rem;
+}
+
+
+
+
+
+ .sect-color {
+   background-color: #ffffff;
+   position: relative;
+ }
+
+ .testimonial-img {
+   width: 60px;
+   height: 60px;
+ }
+
+ .fade-text span {
+   opacity: 0;
+   transition: opacity 1s ease-in-out;
+   display: inline-block;
+ }
+
+ .fade-text.active span {
+   opacity: 1;
+ }
+
+ @keyframes scroll-left {
+   0% {
+     transform: translateX(0);
+   }
+
+   100% {
+     transform: translateX(20%);
+   }
+ }
+
+ p{
+    font-size: 1.3rem;
+    line-height: 1.6;
+
+ }
+
+
+ .partner-slider {
+   display: flex;
+   width: max-content;
+   animation: scroll-left 15s linear infinite;
+ }
+
+ header {
+   background: #000;
+   color: #fff;
+   font-size: 0.8rem;
+   padding: 0.2rem 0;
+   text-align: center;
+ }
+
+ .logo {
+   max-height: 60px;
+ }
+
+ .logo-c {
+   max-height: 60px;
+   margin: 0 auto;
+   display: block;
+ }
+
+ .text-balanced {
+   text-wrap: balance;
+ }
+
+
+
+ .config {
+   box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+
+ }
+
+ .video-hero {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    
+}
+
+
+
+
+ .hero h1 span {
+   font-weight: 800;
+   font-size: 3rem;
+ }
+
+ .bold {
+   font-weight: 800;
+
+ }
+
+
+ .benefit-card {
+   border: 2px solid #ccc;
+   border-radius: 10px;
+   text-align: center;
+   padding: 1rem;
+   height: 100%;
+ }
+
+ .btn-main {
+   background-color: #000;
+   color: #fff;
+ }
+
+ .btn-secondary {
+   background-color: #eee;
+   color: #000;
+ }
+
+
+
+
+ .sect-color {
+   background: linear-gradient(to right, #eef2f3, #fffb00a0);
+   /*  padding: 4rem 2rem;*/
+   color: #000;
+ }
+
+
+ section {
+   padding: 6rem 0rem;
+
+ }
+
+ #testimonianze h3 {
+   margin-bottom: 5rem;
+ }
+
+ /* Overlay scuro e sfocato */
+ .overlay {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   backdrop-filter: blur(6px);
+   background-color: rgba(0, 0, 0, 0.5);
+   z-index: 9999;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+ /* Overlay visibile solo quando la checkbox è spuntata */
+ #configurator-toggle:not(:checked)~.overlay-configurator {
+   display: none;
+ }
+
+ .overlay-configurator {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   backdrop-filter: blur(6px);
+   background-color: rgba(0, 0, 0, 0.6);
+   z-index: 9999;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+ }
+
+ .overlay-content {
+   background: white;
+   width: 90%;
+   max-width: 900px;
+   height: 80%;
+   border-radius: 1rem;
+   padding: 2rem;
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+ }
+
+
+ /* Wrapper della finestra principale */
+ .config-wrapper {
+   background: white;
+   width: 90%;
+   max-width: 900px;
+   height: 80%;
+   border-radius: 1rem;
+   padding: 2rem;
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+ }
+
+ /* Pulsante chiusura */
+ .close-btn {
+   position: absolute;
+   top: 1rem;
+   right: 1.5rem;
+   font-size: 2rem;
+   background: none;
+   border: none;
+   color: #2c3385;
+   cursor: pointer;
+ }
+
+ /* Opzioni a scelta multipla */
+ .option-cards {
+   display: flex;
+   gap: 1rem;
+   justify-content: center;
+   flex-wrap: wrap;
+ }
+
+ .option-card {
+   flex: 1 1 30%;
+   min-width: 200px;
+   cursor: pointer;
+   border-radius: 10px;
+   overflow: hidden;
+   border: 2px solid #ccc;
+   transition: all 0.3s ease;
+ }
+
+ .option-card input[type="radio"] {
+   display: none;
+ }
+
+ .option-card .card-content {
+   padding: 1.5rem;
+   text-align: center;
+   font-weight: 600;
+ }
+
+ /* Stato selezionato */
+ .option-card input[type="radio"]:checked+.card-content {
+   background-color: #000;
+   color: #fff;
+   border-color: #000;
+ }
+
+ /* Hover */
+
+
+ .flex-container {
+   display: flex;
+   flex-wrap: wrap;
+   border-radius: 10px;
+   padding: 2rem;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.19);
+
+
+
+
+ }
+
+ .faq-item {
+   background: rgba(255, 255, 255, 0.95);
+   margin-bottom: 16px;
+   border-radius: 12px;
+   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+   overflow: hidden;
+   transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+   backdrop-filter: blur(10px);
+ }
+
+ .faq-item:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+ }
+
+ .faq-question {
+   padding: 24px;
+   cursor: pointer;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   font-weight: 600;
+   font-size: 1.1rem;
+   color: #2c3385;
+   transition: background 0.3s ease;
+   position: relative;
+ }
+
+ .faq-question:hover {
+   background: rgba(102, 126, 234, 0.1);
+ }
+
+ .faq-question::after {
+   content: '+';
+   font-size: 1.5rem;
+   font-weight: bold;
+   color: #667eea;
+   transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+ }
+
+ .faq-question.active::after {
+   transform: rotate(45deg);
+ }
+
+ .faq-answer {
+   height: 0;
+   overflow: hidden;
+   transition: height 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+   padding: 0 24px;
+   background: rgba(255, 255, 255, 0.9);
+ }
+
+ .faq-answer p {
+   color: black;
+   line-height: 1.6;
+   font-size: 1rem;
+   padding: 12px 0 24px 0;
+   margin: 0;
+ }
+
+ .faq-item.active {
+   background: rgba(255, 255, 255, 1);
+   box-shadow: 0 8px 40px rgba(102, 126, 234, 0.2);
+ }
+
+
+ .text-red {
+   color: #8c445f;
+
+
+ }
+
+
+
+ .h-300 {
+   height: 300px;
+ }
+
+
+
+
+ .custom-form-section {
+   background-color: #fafafa;
+   padding: 60px 0;
+ }
+
+ .custom-form-box {
+   background-color: #ffffff;
+   border: 1px solid #eee;
+   border-radius: 16px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+   padding: 30px;
+   transition: box-shadow 0.3s ease;
+ }
+
+ .custom-form-box:hover {
+   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+ }
+
+ .custom-form-box label {
+   font-weight: 500;
+   color: #4a4a4a;
+ }
+
+ .custom-form-box .form-control {
+   border-radius: 10px;
+   border: 1px solid #ddd;
+   padding: 12px;
+ }
+
+ .custom-form-box .btn-secondary {
+   border-radius: 10px;
+   padding: 10px 20px;
+   background-color: #4a3f5c;
+   border: none;
+ }
+
+ .custom-form-box .btn-secondary:hover {
+   background-color: #372f45;
+ }
+
+ .custom-form-title {
+   font-size: 1.8rem;
+   margin-bottom: 1.5rem;
+   color: #2e2e2e;
+   font-weight: 600;
+ }
+
+
+
+
+
+ .btn-main {
+   position: relative;
+   padding: 10px 30px;
+   background: linear-gradient(90deg, #8c4444 0%, #8c445f 100%);
+   color: white;
+   border: none;
+   font-size: 1rem;
+   font-weight: bold;
+   border-radius: 5px;
+   cursor: pointer;
+   transition: padding 0.3s ease;
+ }
+
+ .icon-chevron {
+   position: absolute;
+   right: 15px;
+   top: 50%;
+   transform: translateY(-50%) translateX(10px);
+   opacity: 0;
+   transition: opacity 0.3s ease, transform 0.3s ease;
+   font-size: 14px;
+   pointer-events: none;
+   color: white;
+ }
+
+ .btn-main:hover {
+   padding-left: 40px;
+   padding-right: 45px;
+ }
+
+ .btn-main:hover .icon-chevron {
+   opacity: 1;
+   transform: translateY(-50%) translateX(0);
+ }
+
+ /* ho chiesto a chat gpt come inserire il colore gradiente all'accordion(opzionale) */
+ .accordion-button:not(.collapsed) {
+   background: linear-gradient(90deg, #71a791 0%, #407667 100%);
+   color: white;
+   box-shadow: none;
+ }
+
+ .accordion-button:not(.collapsed)::after {
+   filter: brightness(0) invert(1);
+   /* rende bianca l'icona SVG */
+ }
+
+ .accordion-button:focus {
+   outline: none;
+   box-shadow: none;
+   border-color: transparent;
+ }
+
+
+
+ /* Nasconde la freccetta Bootstrap */
+ .accordion-button::after {
+   display: none !important;
+ }
+
+ /* Custom Accordion Buttons con colori del sito */
+ .custom-accordion .accordion-button {
+   background: #f0f4f9;
+   color: #31726c;
+   font-weight: 600;
+   padding: 1rem 1.5rem;
+   border-radius: 0.75rem;
+   transition: background 0.3s, color 0.3s;
+   position: relative;
+   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+ }
+
+ .custom-accordion .accordion-button.collapsed {
+   background: #ffffff;
+   color: #31726c;
+ }
+
+ /* Simbolo + o x personalizzato */
+ .custom-accordion .accordion-button .icon {
+   position: absolute;
+   right: 1.5rem;
+   font-size: 1.2rem;
+   font-weight: bold;
+   transition: transform 0.3s ease;
+   color: #407667;
+ }
+
+ .custom-accordion .accordion-button:not(.collapsed) .icon {
+   transform: rotate(45deg);
+   /* + diventa x */
+ }
+
+ /* Corpo della risposta */
+ .custom-accordion .accordion-body {
+   background: #ffffff;
+   padding: 1rem 1.5rem;
+   border-top: 1px solid #d6e2e8;
+   font-size: 0.95rem;
+   color: #444;
+   line-height: 1.6;
+ }
+
+ /* Ombreggiatura soft */
+ .custom-accordion .accordion-item {
+   border: none;
+   box-shadow: 0 3px 8px rgba(91, 141, 165, 0.15);
+ }
+
+
+ @media (min-width: 1200px) {
+   .translate-xl-n3 {
+     transform: translateY(-3rem);
+   }
+ }
+
+
+
+ .testimonial-stagger-left {
+   transform: translateY(-20px);
+ }
+
+ .testimonial-stagger-right {
+   transform: translateY(20px);
+ }
+
+ .testimonial-img {
+   width: 64px;
+   height: 64px;
+   object-fit: cover;
+ }
+
+ .benefit-img {
+   width: 220px;
+   height: 220px;
+   object-fit: contain;
+ }
+
+
+ .sponsor {
+   max-height: 60px;
+   /* o 50px, regola a piacere */
+   object-fit: contain;
+   opacity: 0.8;
+   transition: transform 0.3s ease, opacity 0.3s ease;
+ }
+
+ .sponsor:hover {
+   transform: scale(1.05);
+   opacity: 1;
+ }
+
+ .change:hover {
+   background: #2c338554;
+ }
+
+
+ /* Overlay full screen */
+ .overlay {
+   position: fixed;
+   top: 0;
+   left: 0;
+   right: 0;
+   bottom: 0;
+   background: rgba(0, 0, 0, 0.6);
+   backdrop-filter: blur(6px);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   z-index: 1050;
+   /* sopra bootstrap */
+ }
+
+ .configurator-overlay {
+   position: fixed;
+   inset: 0;
+   background: rgba(0, 0, 0, 0.6);
+   backdrop-filter: blur(6px);
+   z-index: 1050;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ /* Container principale configuratore + progress bar */
+ .configurator-wrapper {
+   display: flex;
+   gap: 1.5rem;
+   max-width: 1200px;
+   width: 95%;
+   max-height: 90vh;
+   height: 800px;
+ }
+
+ /* Progress bar verticale */
+ .progress-container {
+   position: relative;
+   width: 80px;
+   background: #f5f5f5;
+   border-radius: 12px;
+   padding: 30px 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+ }
+
+
+.progress-container .line {
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+   top: 30px;
+   bottom: 30px;
+   width: 6px;
+   background: #ccc;
+   border-radius: 3px;
+   z-index: 1;
+ }
+
+.price-label {
+  font-weight: 600;
+  color: #000;
+}
+
+.price-value {
+  color: #2c3385;
+  font-weight: 600;
+}
+
+
+ .progress-container .progress {
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+   top: 30px;
+   width: 6px;
+   background: #2c3385;
+   border-radius: 3px;
+   z-index: 2;
+   transition: height 0.4s ease-in-out;
+   height: 0;
+ }
+
+ .progress-container .steps {
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   gap: 60px;
+   z-index: 3;
+ }
+
+ .progress-container .step {
+   width: 35px;
+   height: 35px;
+   border-radius: 50%;
+   background: #d4d5dd;
+   border: 3px solid #aaa;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 16px;
+   font-weight: bold;
+   color: #666;
+   transition: all 0.3s ease;
+   box-shadow: 0 0 0 2px rgb(255, 255, 255);
+ }
+
+ .progress-container .step.completed {
+   background: #2c3385;
+   border-color: #2c3385;
+   color: white;
+   transform: scale(1.1);
+ }
+
+ .progress-container .active-indicator {
+   position: absolute;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 48px;
+   height: 48px;
+   border-radius: 50%;
+   border: 4px solid #2c3385;
+   background: transparent;
+   transition: top 0.4s cubic-bezier(.4,2,.6,1);
+   z-index: 2;
+   box-shadow: 0 0 8px rgba(44, 51, 133, 0.3);
+ }
+
+
+ .progress-container .active-indicator {
+   z-index: 2;
+   /* sotto al testo degli step */
+ }
+
+ .progress-container .step {
+
+   z-index: 3;
+ }
+
+ .progress-container .step.completed {
+   z-index: 3;
+
+ }
+
+ .progress-container .step.active {
+   font-weight: 800;
+   z-index: 4;
+ }
+
+/* Responsive progress bar per mobile */
+@media (max-width: 768px) {
+  .configurator-wrapper {
+    flex-direction: column;
+    gap: 1rem;
+    width: 98%;
+    max-height: 95vh;
+    height: auto;
+  }
+
+  .progress-container {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .progress-container .line {
+    position: absolute;
+    left: 15px;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 4px;
+    width: auto;
+  }
+
+  .progress-container .progress {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 4px;
+    width: 0;
+    transition: width 0.4s ease-in-out;
+  }
+
+  .progress-container .steps {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    width: 100%;
+    justify-content: space-between;
+    z-index: 3;
+  }
+
+  .progress-container .step {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+    border-width: 2px;
+  }
+
+  .progress-container .active-indicator {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 32px;
+    height: 32px;
+    border-width: 2px;
+    transition: left 0.4s ease-in-out;
+  }
+
+  /* Responsive configurator content */
+  .configurator-content {
+    max-height: 70vh;
+    height: auto;
+    padding: 1rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 95%;
+    max-width: 500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  
+  /* Assicura che non ci siano scrollbar indesiderate */
+  .configurator-wrapper {
+    overflow: visible !important;
+  }
+
+  .configurator-content h1 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.3;
+  }
+
+  .configurator-content h2 {
+    font-size: 1.1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.3;
+    margin-bottom: 0.5rem !important;
+  }
+  
+  .configurator-header {
+    margin-bottom: 0.5rem !important;
+  }
+
+  .configurator-content h5 {
+    font-size: 0.9rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+    margin-bottom: 0.5rem !important;
+  }
+
+  #options-container {
+    gap: 0.75rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0.75rem !important;
+    overflow-y: hidden !important;
+    margin-bottom: 0.5rem !important;
+    margin-top: 0.5rem !important;
+  }
+  
+  /* Sovrascrive le classi Bootstrap */
+  #options-container.row {
+    margin-top: 0.5rem !important;
+    padding-top: 0 !important;
+  }
+  
+  #options-container.g-3 {
+    gap: 0.75rem !important;
+  }
+
+  #options-container > div {
+    flex: 0 0 calc(50% - 0.375rem);
+    min-width: 120px;
+    max-width: calc(50% - 0.375rem);
+    padding: 0.25rem;
+  }
+
+  .config-card {
+    padding: 0.5rem;
+    min-height: 100px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+  }
+
+  .config-card.selected {
+    transform: scale(1.02);
+    box-shadow: 0 2px 8px rgba(44, 51, 133, 0.3);
+    z-index: 10;
+  }
+
+  .config-icon-wrapper {
+    height: 45px;
+  }
+
+  .config-icon {
+    max-height: 36px;
+    max-width: 100%;
+  }
+
+  .config-label {
+    font-size: 0.8rem;
+    line-height: 1.2;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+  }
+
+  #next-btn {
+    margin-top: 1rem !important;
+    width: auto !important;
+    min-width: 120px !important;
+    max-width: 200px !important;
+    position: relative !important;
+    bottom: auto !important;
+    right: auto !important;
+    align-self: flex-end !important;
+    margin-left: auto !important;
+    display: block !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    text-overflow: clip !important;
+    background: linear-gradient(90deg, #8c4444 0%, #8c445f 100%) !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+    border-radius: 5px !important;
+    cursor: pointer !important;
+    transition: padding 0.3s ease !important;
+    padding: 0.6rem 1rem !important;
+    font-size: 0.9rem !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+  
+  /* Sovrascrive le classi Bootstrap per tablet */
+  #next-btn.btn-sm {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.9rem !important;
+  }
+  
+  #next-btn.ms-3 {
+    margin-left: auto !important;
+  }
+  
+  /* Hover effect per tablet */
+  #next-btn:hover {
+    padding-left: 0.8rem !important;
+    padding-right: 1.2rem !important;
+  }
+
+  /* Fix recap section for mobile */
+  .recap-wrapper {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0;
+    margin-top: 1rem;
+  }
+
+  .recap-left,
+  .recap-right {
+    flex: 1 1 100%;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+
+  .recap-item {
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    margin-bottom: 1rem;
+  }
+
+  .recap-text {
+    font-size: 0.9rem;
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .price-line {
+    white-space: normal;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .cost-row {
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .platform-option .form-check-label {
+    font-size: 0.85rem;
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .price-label,
+  .price-value {
+    font-size: 0.9rem;
+  }
+  
+  #next-btn {
+    margin-top: 0.3rem !important;
+    width: auto !important;
+    min-width: 100px !important;
+    max-width: 180px !important;
+    position: relative !important;
+    bottom: auto !important;
+    right: auto !important;
+    align-self: flex-end !important;
+    margin-left: auto !important;
+    font-size: 0.8rem !important;
+    padding: 0.5rem 0.8rem !important;
+    display: block !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    text-overflow: clip !important;
+    background: linear-gradient(90deg, #8c4444 0%, #8c445f 100%) !important;
+    color: white !important;
+    border: none !important;
+    font-weight: bold !important;
+    border-radius: 5px !important;
+    cursor: pointer !important;
+    transition: padding 0.3s ease !important;
+  }
+  
+  /* Sovrascrive le classi Bootstrap */
+  #next-btn.btn-sm {
+    padding: 0.4rem 0.8rem !important;
+    font-size: 0.8rem !important;
+  }
+  
+  #next-btn.ms-3 {
+    margin-left: auto !important;
+  }
+  
+  /* Hover effect per mobile */
+  #next-btn:hover {
+    padding-left: 0.6rem !important;
+    padding-right: 0.9rem !important;
+  }
+}
+
+/* Extra small mobile devices */
+@media (max-width: 480px) {
+  .configurator-wrapper {
+    width: 100%;
+    max-height: 100vh;
+    margin: 0;
+  }
+
+  .progress-container {
+    width: 70%;
+    height: 40px;
+    padding: 0 10px;
+    margin: 0 auto;
+  }
+
+  .progress-container .step {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+    border-width: 1px;
+  }
+
+  .progress-container .active-indicator {
+    width: 26px;
+    height: 26px;
+    border-width: 1px;
+  }
+
+  .configurator-content {
+    padding: 0.3rem;
+    max-height: 75vh;
+    overflow: visible !important;
+    width: 95%;
+    max-width: 340px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border-radius: 0;
+    background: #fff;
+    position: relative;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  /* Wrapper interno per lo scroll */
+  .configurator-content > * {
+    max-height: calc(65vh - 1.5rem);
+    overflow-y: auto;
+    padding-right: 0.5rem;
+    border-radius: 0;
+    background: #fff;
+  }
+
+  /* Scrollbar personalizzata per mobile */
+  .configurator-content > *::-webkit-scrollbar {
+    width: 6px;
+    background: transparent;
+  }
+  .configurator-content > *::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 6px;
+  }
+  .configurator-content > * {
+    scrollbar-width: thin;
+    scrollbar-color: #e0e0e0 transparent;
+  }
+
+
+
+  /* Scrollbar personalizzata per mobile */
+  .configurator-content::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+  }
+  .configurator-content::-webkit-scrollbar-thumb {
+    background: #e0e0e0;
+    border-radius: 8px;
+  }
+  .configurator-content {
+    scrollbar-width: thin;
+    scrollbar-color: #e0e0e0 transparent;
+  }
+
+  .configurator-content h1 {
+    font-size: 1rem !important;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.2;
+    margin-bottom: 0.3rem !important;
+    white-space: normal !important;
+    overflow: hidden !important;
+  }
+
+  .configurator-content h2 {
+    font-size: 0.85rem !important;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.3;
+    margin-bottom: 0.3rem !important;
+  }
+
+  .configurator-content h5 {
+    font-size: 0.85rem !important;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+    margin-bottom: 0.3rem !important;
+  }
+  
+  .configurator-header {
+    margin-bottom: 0.3rem !important;
+  }
+
+  #options-container {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0.2rem 0.2rem !important;
+    overflow: visible !important;
+    margin-top: 0.2rem !important;
+    margin-bottom: 0.2rem !important;
+  }
+  
+  /* Sovrascrive le classi Bootstrap per mobile */
+  #options-container.row {
+    margin-top: 0.3rem !important;
+    padding-top: 0 !important;
+  }
+  
+  #options-container.g-3 {
+    gap: 0.3rem !important;
+  }
+
+  #options-container > div {
+    flex: 0 0 100%;
+    min-width: auto;
+    max-width: 240px;
+    margin: 0 auto;
+    padding: 0.2rem;
+    height: auto;
+  }
+
+  .config-card {
+    min-height: 50px !important;
+    padding: 0.4rem 0.3rem 0.3rem 0.3rem !important;
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    border-radius: 0;
+    overflow: visible !important;
+    position: relative;
+  }
+
+  .recap-wrapper > div {
+    background: #fff;
+    border-radius: 0;
+    box-shadow: 0 2px 8px rgba(44,51,133,0.07);
+    margin-bottom: 1rem;
+    padding: 1rem;
+  }
+
+  .config-card.selected {
+    transform: scale(1.01);
+    box-shadow: 0 1px 4px rgba(44, 51, 133, 0.3);
+    z-index: 10;
+  }
+
+  .config-icon-wrapper {
+    height: 16px;
+  }
+
+  .config-icon {
+    max-height: 12px;
+    max-width: 100%;
+  }
+
+  .config-label {
+    font-size: 0.6rem !important;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+    line-height: 1.1;
+    padding: 0.2rem 0.1rem !important;
+    margin: 0 !important;
+    position: relative;
+    z-index: 10 !important;
+    display: block;
+    width: 100%;
+    top: 0.05rem;
+  }
+
+  /* Fix specifico per la Q tagliata */
+  .config-card .config-label:first-letter {
+    display: inline-block;
+    margin-top: 0.3rem;
+    padding-top: 0.2rem;
+  }
+
+  /* Extra small recap fixes */
+  .recap-wrapper {
+    gap: 1.5rem;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .recap-text {
+    font-size: 0.8rem !important;
+    line-height: 1.3;
+  }
+
+  .cost-row {
+    font-size: 0.8rem !important;
+    line-height: 1.3;
+  }
+
+  .platform-option .form-check-label {
+    font-size: 0.75rem !important;
+    line-height: 1.3;
+  }
+
+  .recap-item {
+    margin-bottom: 0.75rem;
+  }
+
+  .price-label,
+  .price-value {
+    font-size: 0.8rem !important;
+  }
+}
+
+ /* configurator-content rimane identico, ma ora si adatta */
+ .configurator-content {
+   position: relative;
+   flex-grow: 1;
+   max-height: 80vh;
+   height: 800px;
+   overflow-y: auto;
+   overflow-x: hidden;
+   background: white;
+   padding: 2rem;
+   border-radius: 0.5rem;
+   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+   box-sizing: border-box;
+   width: 100%;
+ }
+
+ /* Gli altri stili rimangono invariati */
+ .configurator-header {
+   text-align: left;
+   flex-shrink: 0;
+ }
+
+
+
+ .option-icon {
+   display: block;
+   margin: 0 auto 8px;
+   height: 40px;
+ }
+
+
+
+ .config-card {
+   width: 100%;
+   height: 100%;
+   padding: 1rem;
+   text-align: center;
+   border: 1px solid #ddd;
+   border-radius: 12px;
+   transition: all 0.3s ease;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+ }
+
+
+ /* Hover blu sbiadito */
+ .config-card:hover {
+   background-color: #2c338538;
+ }
+
+ /* Click: blu acceso + ingrandimento */
+ .config-card.selected {
+   background-color: #2c3385bb;
+   color: white ;
+   transform: scale(1.05);
+   box-shadow: 0 4px 12px rgba(44, 51, 133, 0.3);
+   z-index: 10;
+ }
+ 
+ .config-card.selected img {
+  filter: brightness(0) invert(1); /* Rende l'icona bianca se è un SVG o immagine con colori neri */
+}
+
+.config-card.selected .config-label {
+  color: white;
+}
+
+
+ .configurator-content h2,
+ .configurator-content h5 {
+   text-align: left;
+ }
+
+ .config-icon-wrapper {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 80px;
+   margin-bottom: 0.5rem;
+ }
+
+ .config-icon {
+   max-height: 64px;
+   max-width: 100%;
+   object-fit: contain;
+ }
+ 
+
+ .config-label {
+   margin-top: 0.8rem;
+   font-weight: 600;
+ }
+
+ #options-container {
+   flex-grow: 1;
+   /* prende tutto lo spazio rimasto */
+   display: flex;
+   justify-content: flex-start;
+   /* allinea a sinistra */
+   align-items: flex-start;
+   /* allinea in alto */
+   gap: 1rem;
+   flex-wrap: wrap;
+   padding: 1rem;
+   width: 100%;
+   box-sizing: border-box;
+   overflow-x: hidden;
+   overflow-y: hidden;
+ }
+
+ #options-container>div {
+   /* i singoli col-4 */
+   flex: 0 0 300px;
+   /* larghezza fissa delle card */
+   max-width: 300px;
+   box-sizing: border-box;
+   padding: 0.5rem;
+ }
+
+ .configurator-content h1 {
+   text-align: left;
+   font-weight: 700;
+   font-size: 3rem;
+ }
+
+ #next-btn {
+   position: absolute;
+   bottom: 20px;
+   right: 20px;
+   width: auto;
+   min-width: 150px;
+ }
+
+.recap-wrapper {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 3rem;
+  margin-top: 2rem;
+  padding-left: 0;
+  flex-wrap: nowrap;
+}
+
+
+.recap-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 0;
+  margin-left: 0;
+  flex: 1 1 50%;
+}
+
+.gap-p{
+  gap: 4rem;
+}
+
+.recap-right {
+  display: flex;
+  flex-direction: column;
+  padding-left: 4rem;
+  flex: 1 1 50%;
+}
+
+@media (max-width: 768px) {
+  .recap-left,
+  .recap-right {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.price-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  white-space: nowrap;
+}
+
+
+.price-label {
+  font-weight: 600;
+  color: #000;
+}
+
+.price-value {
+  color: #2c3385;
+  font-weight: 600;
+
+}
+
+
+.divider {
+  width: 2px;
+  background-color: #ccc;
+  height: 100%;
+}
+
+.recap-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.recap-icon {
+  width: 40px;
+  height: auto;
+}
+
+.recap-icon-small {
+  width: 40px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+
+.recap-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.platform-option {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.platform-option .form-check {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+}
+
+.platform-option .form-check-input {
+  margin-top: 0.2rem;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+}
+
+.platform-option .form-check-label {
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+}
+
+.cost-label {
+  font-weight: 600;
+}
+
+
+.cost-value {
+  font-weight: bold;
+  color: #2c3385;
+}
+
+:root {
+  --kecert-blu: #2c3385;
+  --kecert-bordeaux: #8c445f;
+  --kecert-bordeaux-scuro: #8c4444;
+  --kecert-grigiochiaro: #eef2f3;
+  --kecert-bluscuro: #2c3e50;
+}
+
+/* Footer KeCert - Versione semplificata con 2 colori */
+.kecert-footer {
+  background: var(--kecert-blu);
+  color: #fff;
+}
+.kecert-footer .footer-social {
+  background: rgba(255, 255, 255, 0.1);
+}
+.kecert-footer a,
+.kecert-footer .footer-link {
+  color: #fff;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.kecert-footer a:hover,
+.kecert-footer .footer-link:hover {
+  opacity: 0.8;
+}
+.kecert-footer .footer-title {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.kecert-footer .footer-newsletter .form-control {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.kecert-footer .footer-newsletter .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.kecert-footer .footer-newsletter .btn {
+  border-color: #fff;
+  color: #fff;
+  background: transparent;
+}
+.kecert-footer .footer-newsletter .btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.kecert-footer .footer-copyright {
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+/* Forza colore bianco per tutte le icone social */
+.kecert-footer .fab {
+  color: #fff !important;
+}
+.kecert-footer .fas {
+  color: #fff !important;
+}
+.kecert-footer .far {
+  color: #fff !important;
+}
+/* Assicura che tutto il testo sia bianco */
+.kecert-footer h1,
+.kecert-footer h2,
+.kecert-footer h3,
+.kecert-footer h4,
+.kecert-footer h5,
+.kecert-footer h6,
+.kecert-footer p,
+.kecert-footer span,
+.kecert-footer small {
+  color: #fff !important;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+  .kecert-footer .footer-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    margin-top: 1.5rem;
+  }
+  
+  .kecert-footer .footer-link {
+    font-size: 0.95rem;
+    padding: 0.25rem 0;
+  }
+  
+  .kecert-footer .footer-newsletter .form-control {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .kecert-footer .footer-newsletter .btn {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+  }
+  
+  .kecert-footer .fab {
+    font-size: 1.2rem !important;
+  }
+  
+  .kecert-footer .fs-5 {
+    font-size: 1.1rem !important;
+  }
+  
+  .kecert-footer .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .kecert-footer .py-5 {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+  
+  .kecert-footer .py-3 {
+    padding-top: 1rem !important;
+    padding-bottom: 1rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .kecert-footer .footer-title {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+  }
+  
+  .kecert-footer .footer-link {
+    font-size: 0.9rem;
+    padding: 0.2rem 0;
+  }
+  
+  .kecert-footer .footer-newsletter .form-control {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.6rem;
+  }
+  
+  .kecert-footer .footer-newsletter .btn {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+  }
+  
+  .kecert-footer .fab {
+    font-size: 1rem !important;
+  }
+  
+  .kecert-footer .fs-5 {
+    font-size: 1rem !important;
+  }
+  
+  .kecert-footer .py-5 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+  
+  .kecert-footer .py-3 {
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+  }
+  
+  .kecert-footer .me-3 {
+    margin-right: 0.75rem !important;
+  }
+}
+
+/* Extra note styling for mobile responsiveness */
+#extra-note-step0,
+#extra-note-step1 {
+  font-size: 0.85rem;
+  margin-top: 1rem;
+  width: 100%;
+  text-align: end;
+}
+
+#extra-note-step0 {
+  padding-right: 5rem;
+}
+
+#extra-note-step1 {
+  padding-right: 15rem;
+}
+
+#more-than-50,
+#more-than-30 {
+  color: #2c3385;
+  text-decoration: underline;
+}
+
+/* Mobile adaptations for extra notes */
+@media (max-width: 768px) {
+  #extra-note-step0,
+  #extra-note-step1 {
+    font-size: 0.75rem !important;
+    margin-top: 0.2rem !important;
+    text-align: center !important;
+    position: relative !important;
+    width: 100% !important;
+    display: block !important;
+  }
+  
+  #extra-note-step0 {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+  }
+  
+  #extra-note-step1 {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+  .col-4:has(#extra-note-step1) .config-card:last-child {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .col-4:has(#extra-note-step1) {
+    gap: 0 !important;
+  }
+
+  /* Riduci il margine sotto l'ultima config-card sopra la nota */
+  .col-4:has(#extra-note-step1) .config-card:last-child {
+    margin-bottom: 0.1rem !important;
+  }
+  
+  #more-than-50,
+  #more-than-30 {
+    font-size: 0.75rem !important;
+  }
+  
+  /* Assicura che la nota sia posizionata correttamente dopo le colonne */
+  #options-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+  }
+  
+  /* Stile per le colonne che contengono note */
+  .col-4:has(#extra-note-step0),
+  .col-4:has(#extra-note-step1) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  /* Mobile styles for back button */
+  .back-link {
+    font-size: 0.9rem !important;
+    margin-bottom: 0.5rem !important;
+    padding: 0.4rem 0.6rem !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.4rem !important;
+    transition: background-color 0.3s ease !important;
+  }
+
+  .back-link i {
+    font-size: 0.8rem !important;
+  }
+
+  /* Mobile styles for recap layout - only when in recap step */
+  #options-container .recap-left,
+  #options-container .recap-right {
+    flex: 1 1 100% !important;
+    min-width: auto !important;
+    max-width: 100% !important;
+    margin-bottom: 1rem !important;
+  }
+
+  /* Add more space between recap sections on mobile */
+  #options-container .recap-left {
+    margin-bottom: 2rem !important;
+  }
+
+  /* Make sure the row container adapts to mobile only in recap */
+  #options-container > div[style*="display: flex"] {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    width: 100% !important;
+    margin-top: 1.5rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #extra-note-step0,
+  #extra-note-step1 {
+    font-size: 0.7rem !important;
+    margin-top: 0.1rem !important;
+    text-align: center !important;
+    position: relative !important;
+    width: 100% !important;
+    display: block !important;
+  }
+  
+  #extra-note-step0 {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+  }
+  
+  #extra-note-step1 {
+    padding-right: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+  .col-4:has(#extra-note-step1) .config-card:last-child {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .col-4:has(#extra-note-step1) {
+    gap: 0 !important;
+  }
+
+  /* Riduci il margine sotto l'ultima config-card sopra la nota */
+  .col-4:has(#extra-note-step1) .config-card:last-child {
+    margin-bottom: 0.1rem !important;
+  }
+  
+  #more-than-50,
+  #more-than-30 {
+    font-size: 0.7rem !important;
+  }
+  
+  /* Assicura che la nota sia posizionata correttamente dopo le colonne */
+  #options-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+  }
+  
+  /* Stile per le colonne che contengono note */
+  .col-4:has(#extra-note-step0),
+  .col-4:has(#extra-note-step1) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  /* Mobile styles for back button for very small screens */
+  .back-link {
+    font-size: 0.8rem !important;
+    margin-bottom: 0.4rem !important;
+    padding: 0.3rem 0.4rem !important;
+    gap: 0.3rem !important;
+  }
+  .back-link i {
+    font-size: 0.7rem !important;
+  }
+  
+
+
+  /* Mobile styles for recap layout on very small screens - only in recap step */
+  #options-container .recap-left,
+  #options-container .recap-right {
+    flex: 1 1 100% !important;
+    min-width: auto !important;
+    max-width: 100% !important;
+    margin-bottom: 0.5rem !important;
+    padding: 0.5rem !important;
+  }
+
+  /* Add more space between recap sections on very small screens */
+  #options-container .recap-left {
+    margin-bottom: 1.5rem !important;
+  }
+
+  /* Ensure recap container is visible on small screens - only in recap */
+  #options-container > div[style*="display: flex"] {
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    width: 100% !important;
+    padding: 0.5rem !important;
+    margin-top: 1rem !important;
+  }
+
+  /* Make recap text smaller on very small screens - only in recap */
+  #options-container .recap-text {
+    font-size: 0.8rem !important;
+  }
+
+  /* Ensure price summary is visible - only in recap */
+  #options-container .recap-right h5 {
+    font-size: 1.1rem !important;
+    margin-bottom: 0.3rem !important;
+  }
+
+  #options-container .recap-right p {
+    font-size: 0.8rem !important;
+    margin-bottom: 0.2rem !important;
+  }
+
+  /* Mobile adaptations for recap icons and text */
+  #options-container .recap-icon-small {
+    width: 20px !important;
+    height: 20px !important;
+    margin-right: 0.3rem !important;
+  }
+
+  #options-container .recap-item {
+    font-size: 0.85rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.8rem !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.4rem !important;
+    padding: 0.3rem 0 !important;
+  }
+
+  #options-container .recap-item i {
+    font-size: 0.9rem !important;
+  }
+
+  #options-container .recap-text {
+    font-size: 0.9rem !important;
+    line-height: 1.4 !important;
+    font-weight: 500 !important;
+  }
+
+  /* Platform option styling for mobile */
+  #options-container .platform-option {
+    margin-top: 0.5rem !important;
+    padding-top: 1rem !important;
+  }
+
+  #options-container .platform-option .form-check-label {
+    font-size: 0.7rem !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Extra small screen adaptations for recap */
+  #options-container .recap-icon-small {
+    width: 16px !important;
+    height: 16px !important;
+    margin-right: 0.2rem !important;
+  }
+
+  #options-container .recap-item {
+    font-size: 0.8rem !important;
+    line-height: 1.2 !important;
+    margin-bottom: 0.6rem !important;
+    gap: 0.3rem !important;
+    padding: 0.2rem 0 !important;
+  }
+
+  #options-container .recap-item i {
+    font-size: 0.8rem !important;
+  }
+
+  #options-container .recap-text {
+    font-size: 0.85rem !important;
+    line-height: 1.3 !important;
+    font-weight: 500 !important;
+  }
+
+  #options-container .recap-right h5 {
+    font-size: 1rem !important;
+    margin-bottom: 0.2rem !important;
+  }
+
+  #options-container .recap-right p {
+    font-size: 0.75rem !important;
+    margin-bottom: 0.15rem !important;
+  }
+
+  #options-container .platform-option .form-check-label {
+    font-size: 0.65rem !important;
+    line-height: 1.2 !important;
+  }
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.d-none {
+  display: none !important;
+}
+.form-custom-input {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  transition: border-color 0.3s;
+}
+
+.form-custom-input:focus {
+  border-color: #2c3385;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(44, 51, 133, 0.2);
+}
+
+/* Fix per il form nello step 5 */
+#consultation-form-step .form-label {
+  font-weight: 500;
+  color: #2c3385;
+}
+#consultation-form-step .form-control {
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+#consultation-form-step .btn-main {
+  margin-top: 1rem;
+  background: linear-gradient(90deg, #8c4444 0%, #8c445f 100%);
+  color: white;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: padding 0.3s ease;
+}
+#form-success-message {
+  text-align: center;
+  font-size: 1.1rem;
+}
+#next-btn.hidden-force {
+  display: none !important;
+}
